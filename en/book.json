@@ -11,11 +11,16 @@
                 {
                     "value": "/en/",
                     "text": "English"
+                },
+                {
+                    "value": "/zh-hant/",
+                    "text": "繁體中文"
                 }
             ]
         },
         "edit-link": {
-            "base": "https://github.com/maxim-top/growai-gitbook-55-1795603068/blob/master"
+            "base": "https://github.com/maxim-top/growai-gitbook-55-1795603068/blob/master",
+            "label": "Edit on GitHub"
         },
         "tbfed-pagefooter": {
             "modify_label": "Updated: ",
